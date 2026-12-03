@@ -30,3 +30,27 @@ node fixes/wish-shop/fix-mangled-literals.mjs path/to/assets/index-c8JPXtOU.js -
 1. 全量下载该 release 的 1652 个文件 → 补丁 → 重新上传草稿 → 预览实跑。
 2. 用同一脚本扫其余卡死包（quarantine / starcraft-ashfall / mp-koeub-ink-run / mp-road-to-the-boat-king），
    确认 `_1` 类损坏是否系统性存在。
+
+## 重传回执（2026-12-04）
+- 新 releaseId `5cb2cfdf-ed07-4819-9f76-22353fd0b020`（version v1，复用了被回收的 v1）
+- files=1652 bytes=221113350 visibility=private published=false
+- preview 到期 2027-01-02
+- 旧 releaseId `ad5968b2-…` 分两轮才删净（首轮 R2 剩 52 个对象，次轮 completed=true），
+  所以第一次重传报「wish-shop v1 is already registered」
+
+## 重传后实跑
+标题页正常出现（「预加载」「退出」「点击画面播放音乐」），无 JS 异常，见 `evidence/title-after-fix.png`。
+
+## 新阻塞：外链资产被 CSP 拦
+包内 972 处引用 `https://www.zaohuacdn.com`（950 个唯一 URL）：
+- 383 个可访问，合计 **572 MB**
+- 567 个已 404
+
+CSP（`apps/play/src/index.ts` 的 `img-src`/`media-src`）只允许包自身 origin，
+所以背景图、视频、mp3 全部被拦，标题页是纯黑。
+
+三条路：
+1. 平台加一条兼容白名单（`img-src`/`media-src` 允许 `https://www.zaohuacdn.com`，仅 rich-import 生效）
+   —— 一处改动 + 部署，同类外链包一起受益；属线上安全策略变更，需要明确授权。
+2. 资产本地化：572 MB 进包，且 567 个链接已死，不划算。
+3. 到此为止：记为「语法已修、外链受限」，转回 P1 其他包。
