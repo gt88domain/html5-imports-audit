@@ -1,0 +1,17 @@
+﻿游戏,Slug,引擎,总体积MB,首屏MB,实测就绪s,进到哪一步,具体表现,游玩帧率(rAF),玩法/5,画面/5,操作/5,性能/5,重玩/5,报错,判定说明,截图
+Wish Shop,wish-shop,Laya/Egret,221.11,210.9,,卡死,载入页 0% 不动（SyntaxError: while_1）,30,0,0,0,0,0,SyntaxError: Unexpected identifier 'while_1'; SyntaxError: Unexpected identifier 'while_1',构建语法错误，前端直接停摆,outputs/证据-p1/wish-shop-1-menu.png / -2-play.png / -3-late.png
+Quarantine,quarantine,自绘/H5,206.91,197.3,,卡死,SENSOR 0% 不动（缺 scene-night / scans-half.glb）,120.1,0,0,0,0,0,,资源缺失导致初始化失败,outputs/证据-p1/quarantine-1-menu.png / -2-play.png / -3-late.png
+我的迷你世界格斗,mini-world-fight,自绘/H5,205.3,195.8,5.9,到选人,角色选择页可交互，未进入对战,30.2,3,3,2,2,3,,30fps 锁帧；205MB 首屏 196MB,outputs/证据-p1/mini-world-fight-1-menu.png / -2-play.png / -3-late.png
+Tachyon Sprint / 超光速冲刺,tachyon-sprint,自绘/H5,175.02,166.9,,环境不支持,Unity WebGL 无 WebGL2 拒绝启动,,,,,,,,需 WebGL2 环境才能判定,outputs/证据-p1/tachyon-sprint-1-menu.png / -2-play.png / -3-late.png
+KOEUB THE KHMER GIRL: INK RUN / 高棉少女：墨潮奔跑,mp-koeub-ink-run,Three.js,165.08,157.4,,卡加载,载入页 28% 停住（157MB 首屏）,30.2,0,3,0,0,0,,美术很强，但首屏太重,outputs/证据-p1/mp-koeub-ink-run-1-menu.png / -2-play.png / -3-late.png
+HEX ARENA · 嚎哭深渊,hex-arena,自绘/H5,147.9,141.0,8.6,到选人,单人练习→英雄选择（艾希等 Riot 素材），未进战斗,30.1,4,5,3,3,4,,30fps；IP 属 Riot，需整套替换,outputs/证据-p1/hex-arena-1-menu.png / -2-play.png / -3-late.png
+LibreCorsa,librecorsa,自绘/H5,128.67,122.7,11.7,未进关,载入 85%（14.7/16.2MB）后停，React #418,30.2,,4,,2,,Error: Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= f,水合失败导致半渲染,outputs/证据-p1/librecorsa-1-menu.png / -2-play.png / -3-late.png
+无尽深渊,endless-abyss,Three.js,111.0,105.9,8.9,进关,真进战斗：卡牌回合制，能量 3/3，敌 23/23,29,5,5,4,4,5,,完成度最高的一档,outputs/证据-p1/endless-abyss-1-menu.png / -2-play.png / -3-late.png
+DOTA 1 · 经典三路战场,dota1,Three.js,105.98,101.1,8.3,到菜单,主菜单完整，进战斗未成功（2 个 404）,30.1,2,3,2,2,2,404 c4Mn0.Em4kLW_-EjdXiEwZlHmsAxbnQia6LGX9oU8r8IRu2OM/manifest.webmanifest; 404 c4Mn0.Em4k,等于要重做 WC3 客户端,outputs/证据-p1/dota1-1-menu.png / -2-play.png / -3-late.png
+Starcraft Ashfall,starcraft-ashfall,Three.js,77.81,74.2,12.9,卡死,“建立战场连接”不动（SyntaxError: Unexpected {）,30.2,0,0,0,0,0,SyntaxError: Unexpected token '{',构建语法错误,outputs/证据-p1/starcraft-ashfall-1-menu.png / -2-play.png / -3-late.png
+鲸鱼娘养成计划,whale-idol,Three.js,76.41,72.9,,进关,进入经营界面，教程弹窗，时间/资源 HUD 齐全,30.2,4,4,3,3,4,,首屏 >45s，云同步提示“待核实”,outputs/证据-p1/whale-idol-1-menu.png / -2-play.png / -3-late.png
+OpusMC,opusmc,自绘/H5,75.93,72.4,41.8,到协议页,用户协议弹窗（需勾选同意后继续）,30.2,,3,,1,,,首屏 41.8s，MC 皮，非官方作品,outputs/证据-p1/opusmc-1-menu.png / -2-play.png / -3-late.png
+emberfall,emberfall,自绘/H5,70.91,67.6,42.0,进关,打完一局并到结算（耗时 00:13，击杀 0）,30,3,4,2,3,3,,一局 13 秒 0 击杀，疑似秒死或结算异常,outputs/证据-p1/emberfall-1-menu.png / -2-play.png / -3-late.png
+Outpost: Horde Defense / 前哨尸潮守点,mp-outpost-horde-defense,Three.js,59.69,56.9,20.6,进关,第一人称教程第 1/13 步，手枪/血条/任务指引齐全,28.9,5,4,4,4,5,404 MTc5ODcyOTc3NX0.xKNNEUbaVv7yuXquxCJwJ9SSDAxGhV4a5rlDUklGODc/sound.pack; 404 baVv7yuXqu,完成度最高的射击类，原创设定,outputs/证据-p1/mp-outpost-horde-defense-1-menu.png / -2-play.png / -3-late.png
+Road to the Boat King / 艇王之路,mp-road-to-the-boat-king,Three.js,54.61,52.1,,卡加载,“正在准备比赛水面”不动,30.1,0,2,0,0,0,,水面初始化卡死,outputs/证据-p1/mp-road-to-the-boat-king-1-menu.png / -2-play.png / -3-late.png
+Kyunbell Maid Cafe / 啾铃女仆咖啡,mp-kyunbell-maid-cafe,Three.js,50.38,48.0,,进关,3D 场景可走动，WASD 提示齐全，Enter 进关,29.8,3,4,3,3,3,,首屏 >45s，需按键 Enter 才能进,outputs/证据-p1/mp-kyunbell-maid-cafe-1-menu.png / -2-play.png / -3-late.png
